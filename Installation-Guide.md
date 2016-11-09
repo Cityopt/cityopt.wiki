@@ -139,6 +139,10 @@ To test the user interface manually:
 Deployment to the server
 ========================
 
+Cityopt tool can be run locally in Eclipse and Tomcat plugin or remotely in a server. The remote server 
+needs Tomcat and Apros (if used) installations. Also the database PostgreSQL has to be installed and
+the database tables created. After this Cityopt tool can be deployed as a WAR file:
+
 1. Build WAR file in Eclipse
 	-Open cityopt-planning project
 	-Right click "Build complete.launch" and select run as build complete
