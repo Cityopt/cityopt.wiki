@@ -61,7 +61,9 @@ user interface runs on the Apache Tomcat web server.
 	you don't have it already (e.g. from cygwin), then please install gzip from
 	[http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
-10. Checkout the code in https://github.com/Cityopt/cityopt
+10. Checkout the code in SVN: https://github.com/Cityopt/cityopt
+        
+        If you would like to work with one of the branches, checkout them in Git.
 
 11. Create Eclipse workspace and import existing maven top level project cityopt-planning
 
