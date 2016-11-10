@@ -146,8 +146,8 @@ needs Tomcat and Apros (if used) installations. Also the database PostgreSQL has
 the database tables created. After this Cityopt tool can be deployed as a WAR file:
 
 1. Build WAR file in Eclipse
-	-Open cityopt-planning project
-	-Right click "Build complete.launch" and select run as build complete
+	- Open cityopt-planning project
+	- Right click "Build complete.launch" and select run as build complete
 2. Connect to the server through remote desktop connection
 	-Copy the new WAR file and SQL script (if changed) to server (C:\Cityopt)
 	-delete the old WAR file
