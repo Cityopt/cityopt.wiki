@@ -1,5 +1,5 @@
 CITYOPT Tool Development Environment installation guide
-==============================================================
+-------------------------------------------------------
 
 The CITYOPT Tool is implemented in Java 8 and built using Maven.  The user 
 interface runs on the Apache Tomcat web server. To install the development
