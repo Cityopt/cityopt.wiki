@@ -123,7 +123,7 @@ TomCat Deployment
 The general tomcat deployment details (url) are part of the pom.xml in web-client.
 The required tomcat credentials are stored in maven settings - a sample settings.xml is provided.
 
-Windows:	C:\Users\UserName\.m2\settings.xml
+Windows:	C:\Users\UserName\\.m2\settings.xml
 
 
 Running tests
