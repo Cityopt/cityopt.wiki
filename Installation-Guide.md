@@ -7,9 +7,8 @@ user interface runs on the Apache Tomcat web server.
 1. Install Java 8 SDK
 
 2. Install Tomcat 7.0 (https://tomcat.apache.org/download-70.cgi)
-	-Add attribute maxPostSize="100000000" to connector elements in Tomcal 7.0/conf/server.xml
-	-Increase max-file-size to 52428800 and max-request-size to 52428800
-		in Tomcat 7.0\webapps\manager\WEB-INF\web.xml
+    - Add attribute maxPostSize="100000000" to connector elements in Tomcal 7.0/conf/server.xml
+    - Increase max-file-size to 52428800 and max-request-size to 52428800 in Tomcat 7.0\webapps\manager\WEB-INF\web.xml
 
 3. Install TortoiseSVN (http://www.tortoisesvn.net)
 
@@ -19,57 +18,56 @@ user interface runs on the Apache Tomcat web server.
 	install the Maven plugin m2e and its Java 8 patches.)
 
 5. Install following Eclipse extension packages (Help menu -> Eclipse marketplace):
-	-Collaboration > Subversive SVN Team provider (version control tool)
-	-Tomcat: development environment for Tomcat web server
-	-JBoss Tools: web and database development tools (Hibernate)
-	-Spring Tool Suite
+    - Collaboration -> Subversive SVN Team provider (version control tool)
+    - Tomcat: development environment for Tomcat web server
+    - JBoss Tools: web and database development tools (Hibernate)
+    - Spring Tool Suite
 
 6. Install Lombok (http://projectlombok.org/download.html)
-	- Open a console window (with administrator privileges if Eclipse is installed 
-	in a restricted directory like C:\Program Files). Change directory to your local 
-	maven repository, where maven should have downloaded the lombok java archive:
-	e.g. `C:\Users\Olli\.m2\repository\org\projectlombok\lombok\1.14.8`.
-	Run the lombok.jar using `java -jar lombok-1.14.8.jar`, select Eclipse 
-	installation folder and restart Eclipse.
+    - Open a console window (with administrator privileges if Eclipse is installed 
+    in a restricted directory like C:\Program Files). 
+    - Change directory to your local maven repository, where maven should have downloaded the lombok java archive:
+    e.g. `C:\Users\Olli\.m2\repository\org\projectlombok\lombok\1.14.8`.
+    - Run the lombok.jar using `java -jar lombok-1.14.8.jar`, select Eclipse 
+    installation folder and restart Eclipse.
 	
 7. Install PostgreSQL 9.4 database server
-	[http://www.enterprisedb.com/products-services-training/pgdownload]
+    [http://www.enterprisedb.com/products-services-training/pgdownload]
 
 8. Install PostGIS 2.1 extension
-	[http://postgis.net/windows_downloads]
+    [http://postgis.net/windows_downloads]
 
-	From the PostgreSQL Stack Builder tool:
-	- pgJDBC (Java database driver for PostgreSQL)
+    From the PostgreSQL Stack Builder tool:
+    - pgJDBC (Java database driver for PostgreSQL)
 
-	The user interface uses a database called `CityOPT` and JUnit tests use a
-	database called `CityOptEmptyTestDb`.  Instructions for setting up the
-	database are in web-client/sql/readme.txt
+    The user interface uses a database called `CityOPT` and JUnit tests use a
+    database called `CityOptEmptyTestDb`.  Instructions for setting up the
+    database are in web-client/sql/readme.txt
 
 9. Install Apros (http://www.apros.fi) (or similar simulation software, see manual)
-	-Get Apros license (http://www.apros.fi/en/contact)
+    - Get Apros license (http://www.apros.fi/en/contact)
 	
-	To run Apros simulations, you need an Apros simulation server profile, which
-	is essentially a batch version of Apros.  By default the Apros simulation
-	server profile should be installed in `C:\Apros\profiles`.
+    To run Apros simulations, you need an Apros simulation server profile, which
+    is essentially a batch version of Apros.  By default the Apros simulation
+    server profile should be installed in `C:\Apros\profiles`.
 
-	Currently we use the `Apros-Combustion-5.13.06-64bit` profile.
+    Currently we use the `Apros-Combustion-5.13.06-64bit` profile.
 
-	You also need a valid Apros license which is activated using the VTT license
-	key manager.
+    You also need a valid Apros license which is activated using the VTT license
+    key manager.
 
-	The Apros simulation server expects to find gzip.exe on the system path.  If
-	you don't have it already (e.g. from cygwin), then please install gzip from
-	[http://gnuwin32.sourceforge.net/packages/gzip.htm]
+    The Apros simulation server expects to find gzip.exe on the system path.  If
+    you don't have it already (e.g. from cygwin), then please install gzip from
+    [http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
 10. Checkout the code in SVN: https://github.com/Cityopt/cityopt
         
-        If you would like to work with one of the branches, checkout them in Git.
+    - If you would like to work with one of the branches, checkout them in Git.
 
 11. Create Eclipse workspace and import existing maven top level project cityopt-planning
 
 12. Install simulation client library
-	-In Eclipse go to cityopt-planning -> cityopt-target 
-		-> Install simulation client library.launch (right click run as -> Install simulation client library)
+	- In Eclipse go to cityopt-planning -> cityopt-target -> Install simulation client library.launch (right click run as -> Install simulation client library)
 
 
 The repository contains the following Eclipse projects:
@@ -147,18 +145,18 @@ the database tables created. After this Cityopt tool can be deployed as a WAR fi
 
 1. Build WAR file in Eclipse
     - Open cityopt-planning project
-	- Right click "Build complete.launch" and select run as build complete
+    - Right click "Build complete.launch" and select run as build complete
 2. Connect to the server through remote desktop connection
-	-Copy the new WAR file and SQL script (if changed) to server (C:\Cityopt)
-	-delete the old WAR file
-	-rename the new WAR file to "CityOPT.war"
+    - Copy the new WAR file and SQL script (if changed) to server (C:\Cityopt)
+    - Delete the old WAR file
+    - Rename the new WAR file to "CityOPT.war"
 3. PostgreSQL database update
-	-Open pgAdmin III
-	-Run the latest SQL database script (if changed) for both CityOPT and EmptyTestDb databases
+    - Open pgAdmin III
+    - Run the latest SQL database script (if changed) for both CityOPT and EmptyTestDb databases
 4. Tomcat manager
-	-Open Tomcat manager on browser (bookmark)
-	-Undeploy old CityOPT application
-	-Stop Tomcat service
-	-Delete the Tomcat's CityOPT directory
-	-Start Tomcat service
-	-Deploy the new WAR file through Tomcat manager
+    - Open Tomcat manager on browser (bookmark)
+    - Undeploy old CityOPT application
+    - Stop Tomcat service
+    - Delete the Tomcat's CityOPT directory
+    - Start Tomcat service
+    - Deploy the new WAR file through Tomcat manager
