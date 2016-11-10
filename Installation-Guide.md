@@ -1,8 +1,9 @@
-CITYOPT Planning Tool Development Environment installation instructions
-=======================================================================
+CITYOPT Tool Development Environment installation guide
+==============================================================
 
-The CITYOPT Planning Tool is implemented in Java 8 and built using Maven.  The
-user interface runs on the Apache Tomcat web server.
+The CITYOPT Tool is implemented in Java 8 and built using Maven.  The user 
+interface runs on the Apache Tomcat web server. To install the development
+environment follow these steps:
 
 1. Install Java 8 SDK
 
@@ -61,13 +62,56 @@ user interface runs on the Apache Tomcat web server.
     [http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
 10. Checkout the code in SVN: https://github.com/Cityopt/cityopt
-        
     - If you would like to work with one of the branches, checkout them in Git.
 
 11. Create Eclipse workspace and import existing maven top level project cityopt-planning
 
 12. Install simulation client library
 	- In Eclipse go to cityopt-planning -> cityopt-target -> Install simulation client library.launch (right click run as -> Install simulation client library)
+
+
+Server installation
+-------------------
+
+Cityopt Tool can be run either locally or it can be deployed to a server as a WAR file.
+If a server is used, it needs the following installations before the tool can be run succesfully:
+
+1. Install Java 8 SDK
+
+2. Install Tomcat 7.0 (https://tomcat.apache.org/download-70.cgi)
+    - Add attribute maxPostSize="100000000" to connector elements in Tomcal 7.0/conf/server.xml
+    - Increase max-file-size to 52428800 and max-request-size to 52428800 in Tomcat 7.0\webapps\manager\WEB-INF\web.xml
+
+3. Install PostgreSQL 9.4 database server
+    [http://www.enterprisedb.com/products-services-training/pgdownload]
+
+4. Install PostGIS 2.1 extension
+    [http://postgis.net/windows_downloads]
+
+    From the PostgreSQL Stack Builder tool:
+    - pgJDBC (Java database driver for PostgreSQL)
+
+    The user interface uses a database called `CityOPT` and JUnit tests use a
+    database called `CityOptEmptyTestDb`.  
+ 
+    - Create database tables (Instructions for setting up the
+    database are in web-client/sql/readme.txt)
+
+5. Install Apros (http://www.apros.fi) (or similar simulation software, see manual)
+    - Get Apros license (http://www.apros.fi/en/contact)
+	
+    To run Apros simulations, you need an Apros simulation server profile, which
+    is essentially a batch version of Apros.  By default the Apros simulation
+    server profile should be installed in `C:\Apros\profiles`.
+
+    Currently we use the `Apros-Combustion-5.13.06-64bit` profile.
+
+    You also need a valid Apros license which is activated using the VTT license
+    key manager.
+
+    The Apros simulation server expects to find gzip.exe on the system path.  If
+    you don't have it already (e.g. from cygwin), then please install gzip from
+    [http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
 
 The repository contains the following Eclipse projects:
