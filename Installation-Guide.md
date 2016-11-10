@@ -114,6 +114,9 @@ If a server is used, it needs the following installations before the tool can be
     [http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
 
+Repository contents
+-------------------
+
 The repository contains the following Eclipse projects:
 
 - web-client - user interface and database access.
@@ -125,15 +128,14 @@ The repository contains the following Eclipse projects:
 - cityopt-target - Apros simulation server client library.
 
 - sim-runner - simple command line interface for the Apros simulation server
-  client library for manual testing.  Not needed for the CityOPT Planning
-  Tool.
+  client library for manual testing.  Not needed for the CityOPT Tool.
 
 - opt-runner - integrates the Opt4J graphical user interface with CityOPT
   modules.  Can be used for testing Opt4J algorithms with Apros models.
-  Not needed for the CityOPT Planning tool.
+  Not needed for the CityOPT tool.
 
 - test-resources - test data shared between multiple subprojects.
-  Not needed for the production version of the CityOPT Planning tool.
+  Not needed for the production version of the CityOPT tool.
 
 - misc - miscellaneous; e.g. an Apros script required in CityOPT.
 
