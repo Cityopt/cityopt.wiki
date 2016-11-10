@@ -137,7 +137,7 @@ To test the user interface manually:
 
 
 Deployment to the server
-========================
+------------------------
 
 Cityopt tool can be run locally in Eclipse and Tomcat plugin or remotely in a server. The remote server 
 needs Tomcat and Apros (if used) installations. Also the database PostgreSQL has to be installed and
