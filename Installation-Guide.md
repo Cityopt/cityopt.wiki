@@ -45,7 +45,8 @@ environment follow these steps:
     database called `CityOptEmptyTestDb`.  Instructions for setting up the
     database are in web-client/sql/readme.txt
 
-9. Install Apros (http://www.apros.fi) (or similar simulation software, see manual)
+9. Install Apros (http://www.apros.fi) 
+    (or similar simulation software, see user guide simulation chapter)
     - Get Apros license (http://www.apros.fi/en/contact)
 	
     To run Apros simulations, you need an Apros simulation server profile, which
