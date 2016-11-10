@@ -146,17 +146,10 @@ the database tables created. After this Cityopt tool can be deployed as a WAR fi
 1. Build WAR file in Eclipse
     - Open cityopt-planning project
     - Right click "Build complete.launch" and select run as build complete
-2. Connect to the server through remote desktop connection
-    - Copy the new WAR file and SQL script (if changed) to server (C:\Cityopt)
-    - Delete the old WAR file
-    - Rename the new WAR file to "CityOPT.war"
+2. Copy the WAR file to the server
 3. PostgreSQL database update
-    - Open pgAdmin III
+    - Open pgAdmin III in the server
     - Run the latest SQL database script (if changed) for both CityOPT and EmptyTestDb databases
-4. Tomcat manager
-    - Open Tomcat manager on browser (bookmark)
-    - Undeploy old CityOPT application
-    - Stop Tomcat service
-    - Delete the Tomcat's CityOPT directory
-    - Start Tomcat service
-    - Deploy the new WAR file through Tomcat manager
+4. Tomcat manager in server
+    - Open Tomcat manager in browser
+    - Deploy the WAR file
