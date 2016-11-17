@@ -64,10 +64,13 @@ environment follow these steps:
 
 10. Checkout the code
     - If you want to use the tool and make changes locally checkout the code
-    in SVN: https://github.com/Cityopt/cityopt
-    - If you would like to develop the tool, create a new branch for it. When you 
-    are finished make a pull request for merging the code to the main branch. 
-    In that case use Git for checking the code out and in: https://github.com/Cityopt/cityopt
+    in SVN and start working with the main branch: 
+    https://github.com/Cityopt/cityopt
+    - If you would like to develop the tool, checkout the code with Git and create 
+    a new branch for it. When you are finished make a pull request for merging the 
+    code to the main branch. 
+    In that case use Git for checking the code out and in: 
+    https://github.com/Cityopt/cityopt
 
 11. Create Eclipse workspace and import existing maven top level project cityopt-planning
 
