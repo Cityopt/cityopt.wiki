@@ -62,8 +62,12 @@ environment follow these steps:
     you don't have it already (e.g. from cygwin), then please install gzip from
     [http://gnuwin32.sourceforge.net/packages/gzip.htm]
 
-10. Checkout the code in SVN: https://github.com/Cityopt/cityopt
-    - If you would like to work with one of the branches, checkout them in Git.
+10. Checkout the code
+    - If you want to use the tool and make changes locally checkout the code
+    in SVN: https://github.com/Cityopt/cityopt
+    - If you would like to develop the tool, create a new branch for it. When you 
+    are finished make a pull request for merging the code to the main branch. 
+    In that case use Git for checking the code out and in: https://github.com/Cityopt/cityopt
 
 11. Create Eclipse workspace and import existing maven top level project cityopt-planning
 
